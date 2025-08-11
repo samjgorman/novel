@@ -35,6 +35,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" suppressHydrationWarning>
       <body>
         <Providers>{children}</Providers>
+        <script src="http://localhost:4000/api/selection-script" id="rivet-selection-script"></script>
       </body>
     </html>
   );
