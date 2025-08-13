@@ -29,7 +29,7 @@ export default function Page() {
           </DialogContent>
         </Dialog>
         <Link href="/docs" className="ml-auto">
-          <Button variant="ghost">Documentation</Button>
+          <Button variant="ghost">Docs</Button>
         </Link>
         <Menu />
       </div>
