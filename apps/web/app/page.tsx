@@ -3,7 +3,7 @@ import { Button } from "@/components/tailwind/ui/button";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/tailwind/ui/dialog";
 import Menu from "@/components/tailwind/ui/menu";
 import { ScrollArea } from "@/components/tailwind/ui/scroll-area";
-import { BookOpen, GithubIcon } from "lucide-react";
+import { BookOpen, GithubIcon, FileText } from "lucide-react";
 import Link from "next/link";
 
 export default function Page() {
@@ -29,7 +29,10 @@ export default function Page() {
           </DialogContent>
         </Dialog>
         <Link href="/docs" className="ml-auto">
-          <Button variant="ghost">Documentation</Button>
+          <Button variant="ghost" className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 gap-2">
+            <FileText className="h-4 w-4" />
+            Docs
+          </Button>
         </Link>
         <Menu />
       </div>
