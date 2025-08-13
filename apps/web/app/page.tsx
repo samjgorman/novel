@@ -17,7 +17,7 @@ export default function Page() {
         </Button>
         <Dialog>
           <DialogTrigger asChild>
-            <Button className="ml gap-2">
+            <Button className="ml gap-2 bg-orange-500 hover:bg-orange-600">
               <BookOpen className="h-4 w-4" />
               Usage in dialog
             </Button>
